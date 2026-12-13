@@ -1,0 +1,6 @@
+Dataset,Total Rows,Total Columns,Missing Values,Missing Percentage,Duplicate Records,Duplicate Percentage,Unique Machines
+Telemetry,876100,6,0,0.0,0,0.0,100
+Errors,3919,3,0,0.0,0,0.0,100
+Maintenance,3286,3,0,0.0,0,0.0,100
+Failures,761,3,0,0.0,0,0.0,98
+Machines,100,3,0,0.0,0,0.0,100
