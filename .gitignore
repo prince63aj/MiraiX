@@ -23,3 +23,5 @@ data/processed/
 
 # Logs
 *.log
+# Generated feature datasets
+data/features/
