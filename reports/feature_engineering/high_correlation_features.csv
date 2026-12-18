@@ -1,0 +1,9 @@
+Feature 1,Feature 2,Correlation,Absolute Correlation
+volt_diff_1h,volt_pct_change_1h,0.9935591573314314,0.9935591573314314
+volt_diff_24h,volt_pct_change_24h,0.9934409313641295,0.9934409313641295
+pressure_diff_1h,pressure_pct_change_1h,0.9911100118165646,0.9911100118165646
+pressure_diff_24h,pressure_pct_change_24h,0.990283832537291,0.990283832537291
+rotate_diff_1h,rotate_pct_change_1h,0.988111121904766,0.988111121904766
+rotate_diff_24h,rotate_pct_change_24h,0.9868610082754603,0.9868610082754603
+vibration_diff_1h,vibration_pct_change_1h,0.9857492471157459,0.9857492471157459
+vibration_diff_24h,vibration_pct_change_24h,0.9851664674338098,0.9851664674338098
