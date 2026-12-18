@@ -1,0 +1,28 @@
+{
+    "target": "failure_next_24h",
+    "prediction_horizon_hours": 24,
+    "training_rows": 606700,
+    "validation_rows": 128700,
+    "input_features": 108,
+    "transformed_features": 111,
+    "evaluation_threshold": 0.5,
+    "primary_metric": "Average_Precision",
+    "models": {
+        "Dummy Classifier": {
+            "strategy": "prior"
+        },
+        "Logistic Regression": {
+            "solver": "lbfgs",
+            "max_iter": 1000,
+            "class_weight": null
+        },
+        "Weighted Logistic Regression": {
+            "solver": "lbfgs",
+            "max_iter": 1000,
+            "class_weight": "balanced"
+        }
+    },
+    "leading_baseline": "Logistic Regression",
+    "leading_average_precision": 0.8134996900489604,
+    "test_dataset_used": false
+}
